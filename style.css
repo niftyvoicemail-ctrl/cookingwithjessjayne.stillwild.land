@@ -1,0 +1,110 @@
+/* Import a nice Google Font that matches your book */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
+
+body {
+    background-color: #fdfbf7; /* Warm parchment color */
+    font-family: 'EB Garamond', serif;
+    color: #4a3018; /* Dark brown text */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background-image: url('https://www.transparenttextures.com/patterns/cream-paper.png'); /* Subtle texture */
+    border-bottom: 2px dashed #d4c3a3;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin: 0 0 10px 0;
+    color: #5c3a21;
+}
+
+header p {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.submit-btn {
+    display: inline-block;
+    background-color: #2c3e50; /* The blue from your bowls */
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #1a252f;
+}
+
+.controls {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.controls select {
+    padding: 8px;
+    font-family: 'EB Garamond', serif;
+    font-size: 1rem;
+    border: 1px solid #d4c3a3;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #4a3018;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.tip-card {
+    background: #fff;
+    border: 1px solid #e0d6c3;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 3px 3px 15px rgba(0,0,0,0.05);
+}
+
+.tip-card h3 {
+    margin-top: 0;
+    color: #8b4513; /* Saddle brown for titles */
+    font-size: 1.5rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.tip-card .author {
+    font-weight: bold;
+    font-style: italic;
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.tip-card img {
+    max-width: 100%;
+    border-radius: 5px;
+    margin-top: 15px;
+    border: 2px solid #eee;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 0.9rem;
+    color: #888;
+    border-top: 2px dashed #d4c3a3;
+    margin-top: 50px;
+}
