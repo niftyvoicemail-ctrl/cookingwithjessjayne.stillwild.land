@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooking with Jess Jayne - Community Tips</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- We use PapaParse to read the Google Sheet data easily -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Cooking with Jess Jayne</h1>
+        <p>Community Tips, Photos & Memories</p>
+        
+        <!-- The sort dropdown -->
+        <div class="controls">
+            <label for="sort-select">Sort by: </label>
+            <select id="sort-select">
+                <option value="newest">Newest First</option>
+                <option value="recipe">Recipe Name (A-Z)</option>
+            </select>
+        </div>
+
+        <!-- REPLACE THIS LINK WITH YOUR ACTUAL GOOGLE FORM LINK -->
+        <a href="YOUR_GOOGLE_FORM_LINK_HERE" class="submit-btn" target="_blank">+ Share Your Own Tip</a>
+    </header>
+
+    <main id="tips-container">
+        <!-- The JavaScript will inject the cards here -->
+        <p class="loading">Loading tips...</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Still Wild Publishing. Made with love.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
