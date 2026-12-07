@@ -1,5 +1,5 @@
 // PASTE YOUR PUBLISHED GOOGLE SHEET CSV LINK HERE
-const googleSheetCsvUrl = 'YOUR_CSV_LINK_HERE';
+const googleSheetCsvUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQ_4hLMSpLx0ffJIKHkcWNCRQxJ51DutKW-yUZEVZEJMpLeLhYOw6qWAe17Xlp63oyFQP8Wu9F5uhde/pub?gid=546386295&single=true&output=csv';
 
 const container = document.getElementById('tips-container');
 const sortSelect = document.getElementById('sort-select');
