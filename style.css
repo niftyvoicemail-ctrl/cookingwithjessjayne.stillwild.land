@@ -192,8 +192,8 @@ footer {
 
 /* ---------- Tip dialog ---------- */
 .submit-btn { cursor: pointer; font-size: 1.05rem; }
-
-#tip-dialog {
+#tip-dialog,
+#recipe-dialog {
     width: min(92vw, 560px);
     max-height: 92vh;
     padding: 1.8rem 1.8rem 1.5rem;
@@ -203,9 +203,10 @@ footer {
     border-radius: 14px;
     box-shadow: 0 12px 40px rgba(74, 42, 26, .4);
 }
-#tip-dialog::backdrop { background: rgba(74, 42, 26, .55); }
-
-#tip-dialog h2 {
+#tip-dialog::backdrop,
+#recipe-dialog::backdrop { background: rgba(74, 42, 26, .55); }
+#tip-dialog h2,
+#recipe-dialog h2 {
     margin: 0 0 1rem;
     text-align: center;
     font-family: "Great Vibes", cursive;
@@ -213,17 +214,20 @@ footer {
     font-size: 2.3rem;
     color: var(--burgundy);
 }
-
-#tip-form label {
+#tip-form label,
+#recipe-form label {
     display: block;
     margin: .8rem 0 .25rem;
     font-weight: 600;
 }
-#tip-form .optional { font-weight: 400; font-style: italic; }
-
+#tip-form .optional,
+#recipe-form .optional { font-weight: 400; font-style: italic; }
 #tip-form input[type="text"],
 #tip-form input[type="url"],
-#tip-form textarea {
+#tip-form textarea,
+#recipe-form input[type="text"],
+#recipe-form input[type="url"],
+#recipe-form textarea {
     width: 100%;
     padding: .55rem .7rem;
     font-family: inherit;
@@ -234,21 +238,31 @@ footer {
     border-radius: 6px;
 }
 #tip-form input:focus-visible,
-#tip-form textarea:focus-visible {
+#tip-form textarea:focus-visible,
+#recipe-form input:focus-visible,
+#recipe-form textarea:focus-visible {
     outline: 3px solid var(--gold);
     outline-offset: 1px;
 }
-#tip-form textarea { resize: vertical; }
+#tip-form textarea,
+#recipe-form textarea { resize: vertical; }
 
-/* spam trap, kept off-screen */
-#tip-website { position: absolute; left: -9999px; width: 1px; height: 1px; }
-
-#tip-status { min-height: 1.5em; margin: .8rem 0 0; text-align: center; font-style: italic; }
-#tip-status.ok { color: #2d6a2d; font-weight: 600; font-style: normal; }
-#tip-status.err { color: var(--heart); font-weight: 600; font-style: normal; }
+/* spam trap, kept off-screen */#tip-website,
+#recipe-website { position: absolute; left: -9999px; width: 1px; height: 1px; }
+#tip-status,
+#recipe-status { min-height: 1.5em; margin: .8rem 0 0; text-align: center; font-style: italic; }
+#tip-status.ok,
+#recipe-status.ok { color: #2d6a2d; font-weight: 600; font-style: normal; }
+#tip-status.err,
+#recipe-status.err { color: var(--heart); font-weight: 600; font-style: normal; }
 
 .dialog-actions { display: flex; gap: .7rem; justify-content: center; margin-top: .6rem; }
 .dialog-actions .btn { cursor: pointer; min-width: 9rem; }
 .btn-plain { color: var(--ink); background: #fffdf6; border-color: var(--gold); }
 .btn-plain:hover { background: #fff3d6; }
-#tip-send:disabled { opacity: .6; cursor: wait; }
+#tip-send:disabled,
+#recipe-send:disabled { opacity: .6; cursor: wait; }
+
+.action-row { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; }
+.submit-btn.red { background: var(--heart); }
+.submit-btn.red:hover { background: #b82e25; }
