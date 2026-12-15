@@ -189,3 +189,66 @@ footer {
     .btn, .submit-btn { transition: none; }
     .btn:hover, .submit-btn:hover { transform: none; }
 }
+
+/* ---------- Tip dialog ---------- */
+.submit-btn { cursor: pointer; font-size: 1.05rem; }
+
+#tip-dialog {
+    width: min(92vw, 560px);
+    max-height: 92vh;
+    padding: 1.8rem 1.8rem 1.5rem;
+    color: var(--ink);
+    background: var(--parchment) url("images/ivory.jpg") center / cover;
+    border: 3px double var(--gold);
+    border-radius: 14px;
+    box-shadow: 0 12px 40px rgba(74, 42, 26, .4);
+}
+#tip-dialog::backdrop { background: rgba(74, 42, 26, .55); }
+
+#tip-dialog h2 {
+    margin: 0 0 1rem;
+    text-align: center;
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-size: 2.3rem;
+    color: var(--burgundy);
+}
+
+#tip-form label {
+    display: block;
+    margin: .8rem 0 .25rem;
+    font-weight: 600;
+}
+#tip-form .optional { font-weight: 400; font-style: italic; }
+
+#tip-form input[type="text"],
+#tip-form input[type="url"],
+#tip-form textarea {
+    width: 100%;
+    padding: .55rem .7rem;
+    font-family: inherit;
+    font-size: 1.05rem;
+    color: var(--ink);
+    background: #fffdf6;
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+}
+#tip-form input:focus-visible,
+#tip-form textarea:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 1px;
+}
+#tip-form textarea { resize: vertical; }
+
+/* spam trap, kept off-screen */
+#tip-website { position: absolute; left: -9999px; width: 1px; height: 1px; }
+
+#tip-status { min-height: 1.5em; margin: .8rem 0 0; text-align: center; font-style: italic; }
+#tip-status.ok { color: #2d6a2d; font-weight: 600; font-style: normal; }
+#tip-status.err { color: var(--heart); font-weight: 600; font-style: normal; }
+
+.dialog-actions { display: flex; gap: .7rem; justify-content: center; margin-top: .6rem; }
+.dialog-actions .btn { cursor: pointer; min-width: 9rem; }
+.btn-plain { color: var(--ink); background: #fffdf6; border-color: var(--gold); }
+.btn-plain:hover { background: #fff3d6; }
+#tip-send:disabled { opacity: .6; cursor: wait; }

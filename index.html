@@ -38,7 +38,7 @@
             </select>
         </div>
 
-        <a href="https://docs.google.com/forms/d/1JOk-fwf6dSlaMlBzOwuD8uRbntX0AebcvRSVzoqSZKg/viewform" class="submit-btn" target="_blank" rel="noopener">+ Share Your Own Tip</a>
+        <button type="button" class="submit-btn" id="open-tip-form">+ Share Your Own Tip</button>
 
         <main id="tips-container">
             <p class="loading">Loading tips...</p>
@@ -49,6 +49,67 @@
         <p>&copy; 2026 Still Wild Publishing. Made with love.</p>
     </footer>
 
+
+    <dialog id="tip-dialog" aria-labelledby="tip-dialog-title">
+        <form id="tip-form" method="dialog">
+            <h2 id="tip-dialog-title">Share a Tip or Memory</h2>
+
+            <label for="tip-name">Your name</label>
+            <input id="tip-name" name="name" type="text" required autocomplete="name">
+
+            <label for="tip-recipe">Recipe name</label>
+            <input id="tip-recipe" name="recipe" type="text" list="recipe-list" required placeholder="Start typing to pick from the book">
+            <datalist id="recipe-list">
+                <option value="Laurne Rhodes's Cheese Cake">
+                <option value="Pat's Ice Cream Dessert">
+                <option value="Peachy Cream Cheese Pie">
+                <option value="Easy Peach Cobbler">
+                <option value="Waynett's Pecan Balls">
+                <option value="Susan Long's Pecan Pie">
+                <option value="Susan Long's 1/2 Batch Chocolate Chip Cookies">
+                <option value="Famous Oatmeal Cookies">
+                <option value="Grandmommy's Butterscotch Oatmeal Cookies">
+                <option value="Momma's Easy Lemon Icebox Pie">
+                <option value="Classic Banoffee Pie">
+                <option value="BBQ Vinegar Sop Mop">
+                <option value="Uncle Nick's White Chicken Sauce">
+                <option value="Greg Handley's Broccoli Potato Soup">
+                <option value="Chicken &amp; Dumplings">
+                <option value="Chicken Casserole">
+                <option value="Aunt Ginger's Jiffy Corn Casserole">
+                <option value="Jessica's Taco Meat">
+                <option value="Tonya &amp; Craig Capps's Creamy Dijon Chicken">
+                <option value="Crock Pot Classic Pot Roast">
+                <option value="Mrs. Mahlon Miller's Crock Pot Sausage and Scalloped Potatoes">
+                <option value="Crock Pot Italian Pot Roast">
+                <option value="Crock Pot Mac &amp; Cheese">
+                <option value="Crock Pot Scalloped Potatoes and Bacon">
+                <option value="Classic Cole Slaw">
+                <option value="Grandma Millie's Super Secret Cole Slaw">
+                <option value="Aunt Ginger's Hawaiian Salad">
+                <option value="Aunt Ginger's Vegetable Salad">
+                <option value="Aunt Ginger's Cheese Ball">
+            </datalist>
+
+            <label for="tip-text">Your tip or memory</label>
+            <textarea id="tip-text" name="tip" rows="5" required></textarea>
+
+            <label for="tip-photo">Photo link <span class="optional">(optional)</span></label>
+            <input id="tip-photo" name="photo" type="url" placeholder="https://">
+
+            <!-- spam trap: people never see this -->
+            <input type="text" name="website" id="tip-website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <p id="tip-status" role="status" aria-live="polite"></p>
+
+            <div class="dialog-actions">
+                <button type="submit" class="btn btn-blue" id="tip-send">Send my tip</button>
+                <button type="button" class="btn btn-plain" id="tip-cancel">Close</button>
+            </div>
+        </form>
+    </dialog>
+
     <script src="script.js"></script>
+    <script src="tip-form.js"></script>
 </body>
 </html>
