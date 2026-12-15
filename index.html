@@ -38,7 +38,10 @@
             </select>
         </div>
 
-        <button type="button" class="submit-btn" id="open-tip-form">+ Share Your Own Tip</button>
+        <div class="action-row">
+            <button type="button" class="submit-btn" id="open-tip-form">+ Share Your Own Tip</button>
+            <button type="button" class="submit-btn red" id="open-recipe-form">Submit a New Recipe</button>
+        </div>
 
         <main id="tips-container">
             <p class="loading">Loading tips...</p>
@@ -59,37 +62,7 @@
 
             <label for="tip-recipe">Recipe name</label>
             <input id="tip-recipe" name="recipe" type="text" list="recipe-list" required placeholder="Start typing to pick from the book">
-            <datalist id="recipe-list">
-                <option value="Laurne Rhodes's Cheese Cake">
-                <option value="Pat's Ice Cream Dessert">
-                <option value="Peachy Cream Cheese Pie">
-                <option value="Easy Peach Cobbler">
-                <option value="Waynett's Pecan Balls">
-                <option value="Susan Long's Pecan Pie">
-                <option value="Susan Long's 1/2 Batch Chocolate Chip Cookies">
-                <option value="Famous Oatmeal Cookies">
-                <option value="Grandmommy's Butterscotch Oatmeal Cookies">
-                <option value="Momma's Easy Lemon Icebox Pie">
-                <option value="Classic Banoffee Pie">
-                <option value="BBQ Vinegar Sop Mop">
-                <option value="Uncle Nick's White Chicken Sauce">
-                <option value="Greg Handley's Broccoli Potato Soup">
-                <option value="Chicken &amp; Dumplings">
-                <option value="Chicken Casserole">
-                <option value="Aunt Ginger's Jiffy Corn Casserole">
-                <option value="Jessica's Taco Meat">
-                <option value="Tonya &amp; Craig Capps's Creamy Dijon Chicken">
-                <option value="Crock Pot Classic Pot Roast">
-                <option value="Mrs. Mahlon Miller's Crock Pot Sausage and Scalloped Potatoes">
-                <option value="Crock Pot Italian Pot Roast">
-                <option value="Crock Pot Mac &amp; Cheese">
-                <option value="Crock Pot Scalloped Potatoes and Bacon">
-                <option value="Classic Cole Slaw">
-                <option value="Grandma Millie's Super Secret Cole Slaw">
-                <option value="Aunt Ginger's Hawaiian Salad">
-                <option value="Aunt Ginger's Vegetable Salad">
-                <option value="Aunt Ginger's Cheese Ball">
-            </datalist>
+            <datalist id="recipe-list"></datalist>
 
             <label for="tip-text">Your tip or memory</label>
             <textarea id="tip-text" name="tip" rows="5" required></textarea>
@@ -109,7 +82,44 @@
         </form>
     </dialog>
 
+
+    <dialog id="recipe-dialog" aria-labelledby="recipe-dialog-title">
+        <form id="recipe-form" method="dialog">
+            <h2 id="recipe-dialog-title">Submit a Recipe</h2>
+
+            <label for="recipe-name">Your name</label>
+            <input id="recipe-name" name="name" type="text" required autocomplete="name">
+
+            <label for="recipe-title">Recipe name</label>
+            <input id="recipe-title" name="title" type="text" required>
+
+            <label for="recipe-ingredients">Ingredients</label>
+            <textarea id="recipe-ingredients" name="ingredients" rows="5" required placeholder="One per line, with amounts"></textarea>
+
+            <label for="recipe-steps">Instructions</label>
+            <textarea id="recipe-steps" name="steps" rows="6" required></textarea>
+
+            <label for="recipe-story">Story or who it came from <span class="optional">(optional)</span></label>
+            <textarea id="recipe-story" name="story" rows="3"></textarea>
+
+            <label for="recipe-photo">Photo link <span class="optional">(optional)</span></label>
+            <input id="recipe-photo" name="photo" type="url" placeholder="https://">
+
+            <!-- spam trap: people never see this -->
+            <input type="text" name="website" id="recipe-website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <p id="recipe-status" role="status" aria-live="polite"></p>
+
+            <div class="dialog-actions">
+                <button type="submit" class="btn btn-blue" id="recipe-send">Send my recipe</button>
+                <button type="button" class="btn btn-plain" id="recipe-cancel">Close</button>
+            </div>
+        </form>
+    </dialog>
+
     <script src="script.js"></script>
+    <script src="recipes.js"></script>
     <script src="tip-form.js"></script>
+    <script src="recipe-form.js"></script>
 </body>
 </html>
