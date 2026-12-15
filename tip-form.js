@@ -1,11 +1,11 @@
 // ===== SETUP: fill these in from your Google Form (see instructions) =====
 const GOOGLE_FORM = {
-    id: "PASTE_FORM_ID_HERE",          // the long id between /d/e/ and /viewform
+    id: "1FAIpQLSdTYIcya61Ybty-Z1nLQuq66fKBP60N5IN3IKF1El5wk4lWKg",          // the long id between /d/e/ and /viewform
     fields: {
-        name:   "entry.0000000000",    // Name
-        recipe: "entry.0000000000",    // Recipe Name
-        tip:    "entry.0000000000",    // Your Tip or Memory
-        photo:  "entry.0000000000"     // Photo Link (Optional)
+        name:   "entry.1630887389",    // Name
+        recipe: "entry.228471283" ,    // Recipe Name
+        tip:    "entry.416766116" ,    // Your Tip or Memory
+        photo:  "entry.649051071"      // Photo Link (Optional)
     }
 };
 // =========================================================================
