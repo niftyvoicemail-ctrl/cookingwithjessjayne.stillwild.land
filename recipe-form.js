@@ -1,13 +1,13 @@
 // ===== SETUP: fill these in from your "Submit a Recipe" Google Form =====
 const RECIPE_FORM = {
-    id: "PASTE_FORM_ID_HERE",          // the long id between /d/e/ and /viewform
+    id: "1FAIpQLSez3Szj8PCmomH612MxwZkQ3CEQZHV7E8_6pUuNx8EaguYUFg",          // the long id between /d/e/ and /viewform
     fields: {
-        name:         "entry.0000000000",   // Your name
-        title:        "entry.0000000000",   // Recipe name
-        ingredients:  "entry.0000000000",   // Ingredients
-        steps:        "entry.0000000000",   // Instructions
-        story:        "entry.0000000000",   // Story or who it came from
-        photo:        "entry.0000000000"    // Photo link
+        name:         "entry.1164382047",   // Your name
+        title:        "entry.1215842109",   // Recipe name
+        ingredients:  "entry.99263935",   // Ingredients
+        steps:        "entry.1162607721",   // Instructions
+        story:        "entry.122631039",   // Story or who it came from
+        photo:        "entry.2055964278"    // Photo link
     }
 };
 // =========================================================================
